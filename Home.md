@@ -16,7 +16,8 @@ If time allows we will add more features such as:
   * inflight
   * landing
   * emergency
-* NOTAMS
+* NOTAMS (Notices to Airmen)
+* TFRs (Temporary Flight Restrictions)
 * Preflight aviation weather forcasts.
 
 # User Stories
