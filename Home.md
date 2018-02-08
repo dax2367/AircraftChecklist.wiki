@@ -5,7 +5,7 @@ Welcome to the Aircraft Checklist wiki!
 
 | Route | Wing | Cockpit | Tail |
 | --- | --- | --- | --- |
-| ![Wing Check](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/275x211p47-thunderbolt-preflight-check.jpg) | ![Check Route](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/wingChk.jpg) | ![Cockpit Check](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/cockpitChk.jpg) | ![Stabilator Check](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/stabilatorChk.jpg) |
+| ![Check Route](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/275x211p47-thunderbolt-preflight-check.jpg) | ![Wing Route](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/wingChk.jpg) | ![Cockpit Check](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/cockpitChk.jpg) | ![Stabilator Check](https://github.com/dax2367/AircraftChecklist/blob/master/PreflightImgs/stabilatorChk.jpg) |
 
 #### We are starting out with a preflight checklist.  
 If time allows we will add more features such as:
