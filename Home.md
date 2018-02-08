@@ -1,2 +1,2 @@
-Welcome to the AircraftChecklist wiki!
+Welcome to the Aircraft Checklist wiki!
 ======================================
