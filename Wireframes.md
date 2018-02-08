@@ -1,4 +1,4 @@
-## Screen schematic for Aircraft Checklist Application
+## Screen schematic for Aircraft Checklist application
 
 | Opening Screen | Available Aircraft | Available Checklists | Checklist Section | Checklist Item |
 | --- | --- | --- | --- | --- |
